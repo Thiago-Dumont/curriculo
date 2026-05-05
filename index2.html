@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo - Thiago Dumont Costa Silva</title>
+
+  <style>
+    @page {
+      size: A4;
+      margin: 8mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #0f172a;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      line-height: 1.18;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 8mm;
+      background: #ffffff;
+    }
+
+    header {
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      border-left: 7px solid #38bdf8;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 7px;
+    }
+
+    h1 {
+      margin: 0;
+      color: #0f172a;
+      font-size: 22px;
+      line-height: 1.05;
+      letter-spacing: 0.1px;
+    }
+
+    .cargo {
+      margin: 2px 0 1px;
+      color: #0369a1;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .contato {
+      margin: 0;
+      color: #334155;
+      font-size: 12px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 68% 32%;
+      gap: 8px;
+      align-items: start;
+    }
+
+    section {
+      margin-bottom: 7px;
+      break-inside: avoid;
+    }
+
+    h2 {
+      margin: 0 0 4px;
+      padding-bottom: 2px;
+      color: #0369a1;
+      border-bottom: 1px solid #7dd3fc;
+      font-size: 13px;
+      line-height: 1.15;
+      letter-spacing: 0.45px;
+      text-transform: uppercase;
+    }
+
+    .resumo {
+      margin: 0;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .experience-card {
+      margin-bottom: 5px;
+      padding: 5px 7px;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-left: 5px solid #38bdf8;
+      border-radius: 8px;
+      break-inside: avoid;
+    }
+
+    .item-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 7px;
+      margin-bottom: 1px;
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    .period {
+      color: #0369a1;
+      white-space: nowrap;
+    }
+
+    .place {
+      margin: 0 0 2px;
+      color: #334155;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 2px 0 0 13px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 1px;
+      padding-left: 1px;
+    }
+
+    .sidebar {
+      padding-left: 8px;
+      border-left: 2px solid #bae6fd;
+    }
+
+    .education {
+      margin-bottom: 5px;
+      padding: 5px 6px;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 7px;
+      break-inside: avoid;
+    }
+
+    .education strong {
+      display: block;
+      margin-bottom: 1px;
+      color: #0f172a;
+      font-size: 12.4px;
+      line-height: 1.15;
+    }
+
+    .education span {
+      color: #334155;
+      font-size: 12px;
+      line-height: 1.15;
+    }
+
+    .skills-box {
+      padding: 6px;
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      border-radius: 8px;
+      break-inside: avoid;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 7px;
+      color: #082f49;
+      background: #38bdf8;
+      border-radius: 999px;
+      font-size: 11.6px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+      }
+
+      header,
+      .education,
+      .skills-box,
+      .tag,
+      .experience-card {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 800px) {
+      body {
+        font-size: 14px;
+        line-height: 1.35;
+      }
+
+      .page {
+        width: 100%;
+        min-height: auto;
+        padding: 14px;
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        padding-left: 0;
+        border-left: none;
+      }
+
+      .item-title {
+        flex-direction: column;
+        gap: 1px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header>
+      <h1>Thiago Dumont Costa Silva</h1>
+      <p class="cargo">Professor de Matemática</p>
+      <p class="contato">Contagem, MG | (31) 99617-4800 | data.apice@gmail.com</p>
+    </header>
+
+    <div class="layout">
+      <div class="main-content">
+        <section aria-labelledby="resumo-profissional">
+          <h2 id="resumo-profissional">Resumo Profissional</h2>
+          <p class="resumo">
+            Professor de Matemática da rede estadual de ensino desde 2012, efetivo desde 2026, com atuação na Educação de Jovens e Adultos (EJA) e na Educação Integral. Pós-graduado em Metodologia do Ensino de Matemática, Educação Contemporânea e Educação Financeira, com experiência na elaboração de material para a Educação Integral e no ensino de educação financeira. Experiência como secretário escolar na rede municipal de Belo Horizonte, com atuação em escrituração, matrículas, vida escolar e conformidade legal. Conhecimentos em planejamento de aulas e legislação educacional.
+          </p>
+        </section>
+
+        <section aria-labelledby="experiencia-profissional">
+          <h2 id="experiencia-profissional">Experiência Profissional</h2>
+
+          <article class="experience-card">
+            <div class="item-title">
+              <span>Professor de Matemática</span>
+              <span class="period">2012 – Atual</span>
+            </div>
+            <div class="place">Secretaria de Estado de Educação de Minas Gerais – SEE MG</div>
+            <ul>
+              <li>Atuação no ensino regular, PROETI, Educação Integral e Educação de Jovens e Adultos (EJA).</li>
+              <li>Planejamento e aplicação de aulas com adaptação de conteúdos e acompanhamento da aprendizagem dos alunos.</li>
+              <li>Elaboração de materiais didáticos para disciplinas da Educação Integral, incluindo o Projeto Escola de Helena.</li>
+              <li>Desenvolvimento de material pedagógico voltado à Educação Financeira.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="item-title">
+              <span>Professor de Matemática</span>
+              <span class="period">2015 – 2025</span>
+            </div>
+            <div class="place">Prefeitura Municipal de Contagem</div>
+            <ul>
+              <li>Atuação na Educação de Jovens e Adultos (EJA) e no Centro de Educação Integral.</li>
+              <li>Desenvolvimento de projetos escolares e planejamento de aulas para diferentes modalidades de ensino.</li>
+              <li>Elaboração de materiais didáticos adaptados às necessidades pedagógicas de cada turma.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="item-title">
+              <span>Secretário Escolar</span>
+              <span class="period">2015 – 2016</span>
+            </div>
+            <div class="place">Rede Municipal de Belo Horizonte</div>
+            <ul>
+              <li>Escrituração escolar, matrículas e organização da vida escolar dos alunos.</li>
+              <li>Garantia da conformidade legal dos registros institucionais.</li>
+              <li>Apoio à gestão administrativa e organização dos processos escolares internos.</li>
+            </ul>
+          </article>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <section aria-labelledby="formacao-academica">
+          <h2 id="formacao-academica">Formação Acadêmica</h2>
+
+          <div class="education">
+            <strong>Pós-graduação em Educação Contemporânea (ênfase em Educação Financeira)</strong>
+            <span>Instituto Una – Projeto Trilhas | 2024 – 2025</span>
+          </div>
+
+          <div class="education">
+            <strong>Pós-graduação em Metodologia do Ensino de Matemática e Física</strong>
+            <span>Faculdade Dynamus de Campinas – FADYC | 2021 – 2022</span>
+          </div>
+
+          <div class="education">
+            <strong>Licenciatura em Matemática</strong>
+            <span>Universidade do Estado de Minas Gerais – UEMG | 2011 – 2015</span>
+          </div>
+        </section>
+
+        <section class="skills-box" aria-labelledby="habilidades">
+          <h2 id="habilidades">Habilidades</h2>
+          <div class="tags">
+            <span class="tag">Legislação Educacional</span>
+            <span class="tag">Gestão de Processos Escolares</span>
+            <span class="tag">Escrituração Escolar</span>
+            <span class="tag">Relacionamento Interpessoal</span>
+            <span class="tag">Proatividade</span>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
